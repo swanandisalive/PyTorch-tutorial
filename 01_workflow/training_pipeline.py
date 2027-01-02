@@ -63,11 +63,12 @@ class MySimpleNN():
 
 
 model = MySimpleNN(X_train_tensor)
-print(model.weights)
-print(model.bias)
+
 
 # create model
 model = MySimpleNN(X_train_tensor)
+print(model.weights)
+print(model.bias)
 
 # define loop
 for epoch in range(epochs):
